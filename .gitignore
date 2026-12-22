@@ -1,0 +1,5 @@
+dist/
+checksums/
+.venv/
+__pycache__/
+notes.md
